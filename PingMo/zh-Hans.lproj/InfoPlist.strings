@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "碰碰兽";
+"NSMotionUsageDescription" = "倾斜和轻摇手机来移动、冲刺和挖宝。传感器原始数据只在本机处理。";
+"NSLocalNetworkUsageDescription" = "发现附近的碰碰兽房间，在局域网同步多人对战。";

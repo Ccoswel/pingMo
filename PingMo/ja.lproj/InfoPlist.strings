@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "ピンモ！";
+"NSMotionUsageDescription" = "傾きと振る動作で移動、ダッシュ、発掘を行います。センサーの生データは端末内で処理します。";
+"NSLocalNetworkUsageDescription" = "同じネットワークで近くのルームを探し、友だちと遊べます。";

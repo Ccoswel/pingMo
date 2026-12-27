@@ -1,0 +1,34 @@
+.DS_Store
+xcuserdata/
+DerivedData/
+.build/
+*.xcuserstate
+
+# Local signing settings, credentials, archives and device diagnostics
+/Local.xcconfig
+*.local.xcconfig
+*.mobileprovision
+*.provisionprofile
+*.p8
+*.p12
+*.cer
+*.pem
+*.key
+*.keychain*
+*.ipa
+*.xcarchive/
+*.xcresult/
+*.dSYM/
+*.ips
+*.crash
+.env
+.env.*
+node_modules/
+build/
+.swiftpm/
+
+# Private release drafts, unbundled input art and old simulator captures
+/Release/
+/*.png
+/Preview/*
+!/Preview/0.5/
